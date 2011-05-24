@@ -10,6 +10,7 @@ Getting started
 ---------------
 
   * [Hacker's guide to Dradis](http://dradisframework.org/hacking.html)
+  * [[Dradis versioning scheme]]
   * [[Dradis git structure]]
   * [[Working with git]]
   * [[Preparing a new release]]
