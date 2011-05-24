@@ -13,7 +13,7 @@ Create a new branch and push it to the repo:
     git checkout master
     git pull origin master
     git branch RB-X.Y
-    git push origin RB-X.Y
+    git push -u origin RB-X.Y
 
 That was easy enough. If you browse to <http://github.com/dradis/dradisframework/> the new **RB-X.Y** branch should be available in the drop-down list.
 
@@ -28,7 +28,7 @@ By now a minor branch for the current version should already exist in the repo. 
 
 Switch to the release branch and pull any changes that may be pending:
 
-    git branch RB-X.Y
+    git checkout RB-X.Y
     git pull origin RB-X.Y
 
 Before you tag a new release, make sure that the version number in `./lib/core/version.rb` matches the new release and that the `CHANGELOG` is up-to-date.
@@ -38,8 +38,38 @@ Before you tag a new release, make sure that the version number in `./lib/core/v
 
 And that should be it. All done.
 
+Updating the _meta_ info
+------------------------
+
+Before every release you need to make sure that the `RELEASE_NOTES` are up to date. It is also worth reviewing the script files used to reset the environment and start the server (`reset.sh` and `start.sh`). All this files exist in a separate git repo:
+
+    cd /tmp/
+    git clone git@github.com:dradis/meta.git
+
+Edit, edit, update, commit, etc.
+
+    git push origin master
+    # if a release branch doesn't exist yet, create it
+    git branch RB-X.Y
+    git push -u origin RB-X.Y
+    # review, version numbers and dates
+    git tag -a REL-X.Y.Z -m 'New release tag for version X.Y.Z'
+    git push --tags
+
 Preparing the source packages
 -----------------------------
+
+We need to grab some bits and pieces from the [dradis/dradisframework](http://github.com/dradis/dradisframework) and [dradis/meta](http://github.com/dradis/meta) repos:
+
+    mkdir /tmp/dradis-X.Y
+    cd /tmp/dradis-X.Y
+    wget https://github.com/dradis/dradisframework/tarball/REL-2.7.1
+    tar -xvvzf REL-2.7.1
+    mv dradis-dradisframework* server
+    rm REL-2.7.1
+    mv server/CHANGELOG .
+
+Create the packages:
 
 
 Preparing the windows installer
