@@ -86,3 +86,28 @@ See the README information at
 
 https://github.com/dradis/w32installer
 
+Update the website
+------------------
+
+* ./public/sha256sum
+* Edit announcement on the home page and a new blog post
+* ./app/views/pages/download.html.erb [check SF.net links and "latest release"]
+* ./app/views/pages/CHANGELOG.html.erb
+* ./app/views/pages/release_timeline.html.erb
+* ./app/views/pages/roadmap.html.erb (Have we closed some of the pending issues?)
+
+
+Update the version information in the repository
+------------------------------------------------
+
+If needed, update the server version number in **master**:
+
+    cd /your/dradis/server/repo
+    git checkout master
+    # edit lib/core/version.rb
+    git commit lib/core/version.rb -m 'We just released version X.Y.Z, master is now the development branch for X.(Y+1)'
+
+TODO
+----
+  * Howto upload to SourceForge
+  * Howto release in Freshmeat
