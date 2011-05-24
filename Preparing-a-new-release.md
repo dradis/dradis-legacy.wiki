@@ -63,14 +63,21 @@ We need to grab some bits and pieces from the [dradis/dradisframework](http://gi
 
     mkdir /tmp/dradis-X.Y
     cd /tmp/dradis-X.Y
-    wget https://github.com/dradis/dradisframework/tarball/REL-2.7.1
-    tar -xvvzf REL-2.7.1
+    curl -L https://github.com/dradis/dradisframework/tarball/REL-2.7.1| tar zx
     mv dradis-dradisframework* server
-    rm REL-2.7.1
-    mv server/CHANGELOG .
+    curl -L https://github.com/dradis/meta/tarball/REL-2.7.1 | tar zx
+    mv dradis-meta*/* .
+    rmdir dradis-meta*
 
 Create the packages:
 
+    cd ../../
+    tar -cvvzf dradis-vX.Y.Z.tar.gz dradis-X.Y/
+    tar -cvvjf dradis-vX.Y.Z.tar.bz2 dradis-X.Y/ 
+
+Remeber to take the SHA256 sum of the archives for the website:
+
+    sha256sum dradis-vX.Y.Z.tar.* 
 
 Preparing the windows installer
 -------------------------------
