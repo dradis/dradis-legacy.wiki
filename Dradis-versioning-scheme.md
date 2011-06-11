@@ -1,3 +1,5 @@
+We follow the [Semantic Versioning](http://semver.org/) specification.
+
 Dradis versions are composed of three digits MAJOR.MINOR.TINY
 
 To check the version of any Dradis instance, go to the **dradis-X.Y** folder and:
