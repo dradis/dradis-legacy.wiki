@@ -1,5 +1,10 @@
-
 If you're a developer who wants to work on the Dradis source code and submit your changes for consideration to be merged into the master branch, here's how. Thanks to Disapora for their [Git Workflow page](https://github.com/diaspora/diaspora/wiki/Git-Workflow) which inspired (and completes) ours.
+
+## If you're not familiar with Git
+
+Maybe this will help:
+
+http://eagain.net/articles/git-for-computer-scientists/
 
 ## Quickfire Do's and Don't's
 
