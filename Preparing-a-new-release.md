@@ -33,7 +33,7 @@ Switch to the release branch and pull any changes that may be pending:
 
 Before you tag a new release, make sure that the version number in `./lib/core/version.rb` matches the new release and that the `CHANGELOG` is up-to-date.
 
-    git tag -a REL-X.Y.Z -m 'New release tag for version X.Y.Z'
+    git tag -a vX.Y.Z -m 'Dradis Framework vX.Y.Z'
     git push --tags
 
 And that should be it. All done.
@@ -53,7 +53,7 @@ Edit, edit, update, commit, etc.
     git branch RB-X.Y
     git push -u origin RB-X.Y
     # review, version numbers and dates
-    git tag -a REL-X.Y.Z -m 'New release tag for version X.Y.Z'
+    git tag -a vX.Y.Z -m 'Dradis Framework vX.Y.Z'
     git push --tags
 
 Preparing the source packages
@@ -63,9 +63,9 @@ We need to grab some bits and pieces from the [dradis/dradisframework](http://gi
 
     mkdir /tmp/dradis-X.Y
     cd /tmp/dradis-X.Y
-    curl -L https://github.com/dradis/dradisframework/tarball/REL-X.Y.Z| tar zx
+    curl -L https://github.com/dradis/dradisframework/tarball/vX.Y.Z| tar zx
     mv dradis-dradisframework* server
-    curl -L https://github.com/dradis/meta/tarball/REL-X.Y.Z | tar zx
+    curl -L https://github.com/dradis/meta/tarball/vX.Y.Z | tar zx
     mv dradis-meta*/* .
     rmdir dradis-meta*
 
