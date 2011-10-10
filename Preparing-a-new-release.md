@@ -5,7 +5,7 @@ We will assume you have an understanding of [[Dradis git structure]] and are com
 
 Before you begin
 ----------------
-A few sanitys check before we push the new branch:
+A few sanity checks before we push the new branch:
 
 * Check the current version number in **master** (in `./lib/core/version.rb`) to make sure it is up-to-date.
 * Update the `CHANGELOG` in **master**
