@@ -2,11 +2,22 @@ This page contains information on how to prepare a new release from the source r
 
 We will assume you have an understanding of [[Dradis git structure]] and are comfortable [[Working with git]]. It will be handy if you are familiar with [[Dradis versioning scheme]] as well.
 
+
+Before you begin
+----------------
+A few sanitys check before we push the new branch:
+
+* Check the current version number in **master** (in `./lib/core/version.rb`) to make sure it is up-to-date.
+* Update the `CHANGELOG` in **master**
+* Review the Wizard pages (`./app/views/wizard/**`) to see if some tweaks are required
+* Review the first-time content in `./db/seeds.rb`
+* Review the _What's new in this version_ content in `./app/views/home/_first_render.rhtml`
+
 Creating a release branch
 -------------------------
 If a minor release branch (e.g. RB-2.7) already exists for the release you're working on, skip to the next section.
 
-So we have been developing in **master** for some time and we are happy with what we have and want to push a new release. A quick sanity check before we push the new branch, check the current version number in **master** (in `./lib/core/version.rb`) to make sure it is up-to-date.
+So we have been developing in **master** for some time and we are happy with what we have and want to push a new release. 
 
 Create a new branch and push it to the repo:
 
