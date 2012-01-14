@@ -60,6 +60,8 @@ Download the reset script, change it to executable, and execute it (do this from
     $ chmod +x reset.sh
     $ ./reset.sh
 
+NOTE: You will get a warning here but it won't affect starting up the console. Essentially, add_to_base is a deprecated method which is invoked because we have an error where images/css don't appear in the public folder.
+
 That should be it, now download the start script and run it (from dradisframework folder)
    
     $ cd /pentest/misc/dradisframework
