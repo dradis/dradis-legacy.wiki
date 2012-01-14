@@ -1,3 +1,5 @@
+# IN PROGRESS, THIS PAGE IS NOT FULLY READY TO VIEW/USE
+
 Remove the old version of Dradis
 
     $ rm -rf /pentest/misc/dradis
