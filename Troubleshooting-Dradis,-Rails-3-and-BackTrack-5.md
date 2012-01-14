@@ -18,9 +18,7 @@ Download the newest version of Dradis
     $ cd /pentest/misc
     $ git clone git://github.com/dradis/dradisframework.git
 
-Fix the Gemfile/Gemfile.lock (currently Issue #62, when resolved, ignore this step or delete these instructions)
-
-Remove sqlite3-ruby from the Gemfile.lock (it is in two places)
+Fix the Gemfile (currently Issue #62, when resolved, ignore this step or delete these instructions)
 
 Change Gemfile from
 
