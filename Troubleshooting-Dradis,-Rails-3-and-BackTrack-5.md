@@ -1,3 +1,5 @@
+**This will get your environment running but the application may not work correctly. This is a means to help contribute to the Rails 3 version, branch 2.8 of Dradis**
+
 Install NodeJS on BackTrack 5
 
     $ cd ~/
