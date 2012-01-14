@@ -14,3 +14,4 @@ Getting started
   * [[Dradis git structure]]
   * [[Working with git]]
   * [[Preparing a new release]]
+  * [[Troubleshooting Dradis, Rails 3 and BackTrack 5]]
