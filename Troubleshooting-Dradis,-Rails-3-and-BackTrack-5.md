@@ -19,37 +19,7 @@ Download the newest version of Dradis
 
     $ cd /pentest/misc
     $ git clone git://github.com/dradis/dradisframework.git
-
-Fix the Gemfile (currently Issue #62, when resolved, ignore this step or delete these instructions)
-
-Change Gemfile from
-
-    if !( (RUBY_PLATFORM =~ /mswin/i) || (RUBY_PLATFORM =~ /mingw/i) )
-      gem 'sqlite3-ruby', '1.2.5', :require => 'sqlite3'
-    else
-      gem 'sqlite3', '1.3.3', :require => 'sqlite3'
-    end
-
-...to...
-
-    gem 'sqlite3'
-
-Gemfile should look something like this
-
-    ....<snippet>....
-    gem 'jquery-rails'
-    gem 'builder'
-    gem 'nokogiri'
-
-    gem 'RedCloth', '4.2.8', :require => 'redcloth'
-    gem 'thor', '0.14.6'
-
-    gem 'ruby-nmap'
-    gem 'sqlite3'
-
-    # Gems required for testing
-    gem 'rspec-rails', :group => [:development, :test]
-    ....</snippet>....
+    $ cd dradisframework/
 
 Next, get your deps installed
 
