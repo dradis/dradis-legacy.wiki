@@ -13,6 +13,6 @@ Contributing to Dradis
   * [[Dradis versioning scheme]]
   * [[Dradis git structure]]
   * [[Working with git]]
-  * [[Contributor's agreement]]
+  * [[Contributor's Agreement]]
   * [[Preparing a new release]]
   * [[Troubleshooting Dradis, Rails 3 and BackTrack 5]]
