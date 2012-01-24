@@ -30,7 +30,8 @@ If you're familiar with git and GitHub, here's the short version of what you nee
 10. Repeat steps 5-8 till dev is complete
 11. Rebase issue branch ($ git checkout 100-new-feature; git rebase master)
 12. Push branch to GitHub ($ git push origin 100-new-feature)
-13. Issue pull request (Click Pull Request button)
+13. Review the [[Dradis Framework Contributor's Agreement]]. Sending us a pull request means you have read and accept to this agreement
+14. Issue pull request (Click Pull Request button)
 
 ## Step-by-step (the long version)
 
