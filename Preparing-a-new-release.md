@@ -80,6 +80,15 @@ We need to grab some bits and pieces from the [dradis/dradisframework](http://gi
     mv dradis-meta*/* .
     rmdir dradis-meta*
 
+Starting on v2.9 we are running on Rails 3.x which means we have to precompile the assets:
+
+    cd server/
+    cp config/database.yml.template config/database.yml
+    RAILS_ENV=production bundle exec rake db:create
+    RAILS_ENV=production bundle exec rake db:migrate
+    RAILS_ENV=production bundle exec rake assets:precompile
+    rm config/database.yml log/production.log db/production.sqlite3
+
 Create the packages:
 
     cd ../
