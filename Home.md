@@ -26,7 +26,7 @@ GitHub: https://github.com/dradis/dradisguides
   * [Running Dradis on Apache](http://guides.dradisframework.org/dradis_on_apache.html)
   * [Running Dradis inside Metasploit's Cygwin](http://guides.dradisframework.org/dradis_on_cygwin.html)
 
-* Guides for Developers
+* Extending Dradis
   * [Plugins overview](http://guides.dradisframework.org/plugins_overview.html)
   * [How to create an import plugin](http://guides.dradisframework.org/plugins_import.html)
   * [How to create an upload plugin](http://guides.dradisframework.org/plugins_upload.html)
