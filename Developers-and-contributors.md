@@ -1,8 +1,24 @@
+This page contains information for Dradis Framework developers and those that want to get involved or contribute code to the project.
 
+All contributions are welcome, but you will make everyone's life easier if you take a few minutes to review the following sections before you send us your code.
+
+New to Dradis development? Maybe you want to review [Dradis development 101 guide](http://guides.dradisframework.org/dradis_development_101.html) and come back here once you're comfortable with Dradis, the Rails console and the *development* environment.
+
+Finally, if you want to start getting involved, signing up for the developers' mailing list is a great idea:
+
+https://lists.sourceforge.net/mailman/listinfo/dradis-devel
+
+
+General information
+-------------------
+  * [[Style guide]]: do you want to send us code? Great, but please adhere to this guidelines.
+  * [[Contributor's Agreement]]: if you want to send us code, make sure you review and agree to this.
   * [Hacker's guide to Dradis](http://dradisframework.org/hacking.html)
-  * [[Dradis versioning scheme]]
-  * [[Dradis git structure]]
-  * [[Working with git]]
-  * [[Contributor's Agreement]]
-  * [[Preparing a new release]]
-  * [[Troubleshooting Dradis, Rails 3 and BackTrack 5]]
+
+
+The source repo
+---------------
+  * [[Working with git]]: very brief introduction to Git.
+  * [[Dradis git structure]]: explains how we use branches and tags.
+  * [[Dradis versioning scheme]]: TL;DR; we use [Semantic Versioning](http://semver.org/)
+  * [[Preparing a new release]]: steps required to push a new version.
