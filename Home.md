@@ -2,7 +2,7 @@ Welcome to the Dradis Framework wiki!
 
 Dradis Framework documentation is split in two different sites:
 
-* Dradis Guides: http://guides.dradisframework.org
+* Dradis Guides
 * This wiki
 
 Dradis Guides
@@ -21,12 +21,4 @@ This Wiki
 The contains information for Dradis **core developers and contributors**. Once you are comfortable with Dradis 
 and maybe after you have tweaked your own installation and decide that you want to contribute and give back to the project, this is the right place to go.
 
-Visit: [Developer's documentation]
-
-  * [Hacker's guide to Dradis](http://dradisframework.org/hacking.html)
-  * [[Dradis versioning scheme]]
-  * [[Dradis git structure]]
-  * [[Working with git]]
-  * [[Contributor's Agreement]]
-  * [[Preparing a new release]]
-  * [[Troubleshooting Dradis, Rails 3 and BackTrack 5]]
+Visit the [[developers and contributors]] page to find out how to get involved.
