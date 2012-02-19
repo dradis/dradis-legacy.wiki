@@ -1,43 +1,27 @@
 Welcome to the Dradis Framework wiki!
 
-This wiki contains information for Dradis **developers and contributors**. If you are a Dradis user and need some help with some of the features:
+Dradis Framework documentation is split in two different sites:
 
-Try the documentation in http://dradisframework.org and http://guides.dradisframework.org
+* Dradis Guides: http://guides.dradisframework.org
+* This wiki
 
-Post your question in the [Community Forums](http://dradisframework.org/community/)
+Dradis Guides
+-------------
+These are tutorials and How-To documents for Dradis users and those that want to customize their Dradis installation.
 
-Dradis Guides: Using and extending Dradis
------------------------------------------
-Main site: http://guides.dradisframework.org
+You can find information on how to get Dradis up and running in Ubuntu, MacOS or BackTrack and guides on how to create your own plugins or use the existing ones (like the WordExport plugin).
 
-GitHub: https://github.com/dradis/dradisguides
+You will also find the [Dradis development 101](http://guides.dradisframework.org/dradis_development_101.html) guide to help you understand the inner workings of the framework and get you developing your own plugins in no time.
 
-* Installation
-  * [Installing Dradis on BackTrack](http://guides.dradisframework.org/install_on_backtrack.html)
-  * [Installing Dradis on Ubuntu](http://guides.dradisframework.org/install_on_ubuntu.html)
-  * [Installing Dradis on FreeBSD](http://guides.dradisframework.org/install_on_freebsd.html)
-  * [Installing Dradis on MacOS](http://guides.dradisframework.org/install_on_macos.html)
-  * **Installing Dradis on Windows**: the installer takes care of everything.
-
-* Reporting
-  * [WordExport report templates](http://guides.dradisframework.org/word_reports.html)
-
-* Advanced Guides
-  * [Running Dradis on Apache](http://guides.dradisframework.org/dradis_on_apache.html)
-  * [Running Dradis inside Metasploit's Cygwin](http://guides.dradisframework.org/dradis_on_cygwin.html)
-
-* Extending Dradis
-  * [Plugins overview](http://guides.dradisframework.org/plugins_overview.html)
-  * [How to create an import plugin](http://guides.dradisframework.org/plugins_import.html)
-  * [How to create an upload plugin](http://guides.dradisframework.org/plugins_upload.html)
-  * How to create an export plugin [coming soon]
-
-* Contribute
-  * [How to contribute to Dradis Guides](http://guides.dradisframework.org/contribute.html)
+Visit: http://guides.dradisframework.org
 
 
-Contributing to Dradis
-----------------------
+This Wiki
+---------
+The contains information for Dradis **core developers and contributors**. Once you are comfortable with Dradis 
+and maybe after you have tweaked your own installation and decide that you want to contribute and give back to the project, this is the right place to go.
+
+Visit: [Developer's documentation]
 
   * [Hacker's guide to Dradis](http://dradisframework.org/hacking.html)
   * [[Dradis versioning scheme]]
