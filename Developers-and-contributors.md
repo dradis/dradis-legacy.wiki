@@ -22,3 +22,8 @@ The source repo
   * [[Dradis git structure]]: explains how we use branches and tags.
   * [[Dradis versioning scheme]]: TL;DR; we use [Semantic Versioning](http://semver.org/)
   * [[Preparing a new release]]: steps required to push a new version.
+
+
+Dradis Framework 3.x
+--------------------
+  * The new architecture
