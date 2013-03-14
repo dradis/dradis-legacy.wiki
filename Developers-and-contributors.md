@@ -40,9 +40,10 @@ Ideas for export plugins:
 First get the repo, switch to the 3.x branch, install dependencies, pack and install the dradis_core gem:
 
     $ cd ~
-    $ git clone git@etdsoftgit:dradis/dradisframework.git dradis3
+    $ git clone git@github.com:dradis/dradisframework.git dradis3
+    $ cd dradis3
     $ git checkout dradis3.x
-    $ cd dradis3/core/
+    $ cd core/
     $ bundle
     $ bundle exec rake install
     $ dradis version
